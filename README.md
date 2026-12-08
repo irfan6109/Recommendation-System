@@ -1,4 +1,8 @@
-# Movie Recommender System
+# 🎬 CineMatch: Movie Recommender System
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://recommendation-system-243bomhwgq2js4e29hpx2r.streamlit.app/)
+
+**Live demo:** https://recommendation-system-243bomhwgq2js4e29hpx2r.streamlit.app/
 
 A content-based movie recommender with a small Streamlit front end. Pick a movie you liked and it suggests similar ones from the TMDB 5000 dataset.
 
@@ -39,6 +43,5 @@ Without a key the app still works and shows coloured placeholders. Never commit 
 
 ## Dataset
 [TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata) from Kaggle.
-
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
