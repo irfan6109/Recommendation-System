@@ -22,7 +22,6 @@ requirements.txt   Python dependencies
 tmdb_5000_movies.csv
 tmdb_5000_credits.csv
 .streamlit/config.toml            Dark theme
-.streamlit/secrets.toml.example   Template for your TMDB key
 ```
 
 ## Run it locally
