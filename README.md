@@ -9,17 +9,20 @@ A content-based movie recommender with a small Streamlit front end. Pick a movie
 4. Cosine similarity between vectors decides which movies are closest.
 
 ## Features
-- Choose how many suggestions to see (3–10)
-- Optional genre filter
-- Match percentage and plot summary for each result
+- **Discover:** pick a movie (or hit "Surprise me") and get similar films with match percentages, genres, ratings and plot summaries
+- **Browse:** most popular and top rated movies, filterable by genre
+- **Sidebar controls:** number of suggestions and genre filter
+- Optional real movie posters through the TMDB API
 
 ## Project structure
 ```
-app.py             Streamlit interface
+app.py             Streamlit interface (Discover, Browse and About pages)
 training.py        Data preparation, vectorising and the recommend() logic
 requirements.txt   Python dependencies
 tmdb_5000_movies.csv
 tmdb_5000_credits.csv
+.streamlit/config.toml            Dark theme
+.streamlit/secrets.toml.example   Template for your TMDB key
 ```
 
 ## Run it locally
